@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "Hb-ch-Personal",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000E9",
+      "name": "全屏显示",
+      "version": "0.17.8-alpha",
+      "versionCode": 38,
+      "summary": "全屏 CarPlay，支持仪表盘地图、中英文切换和昼夜主题。无线连接为实验功能。仅适用于 IHU 3.2。",
+      "author": "SensusPlay",
+      "ihu": [
+        "3.2"
+      ],
+      "url": "0x000000E9-0.17.8-alpha.vbf",
+      "icon": "0x000000E9.png",
+      "size": 1112645,
+      "sha256": "142526d7c0175066e11033723b8904630ff738bfd8249d815ca56bb999530f38"
+    }
+  ]
+}
